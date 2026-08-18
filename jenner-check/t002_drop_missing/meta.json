@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_drop_missing",
+  "source_file": "SAS/Program_1a2_DropMissing.sas",
+  "source_blob_sha": "64bf844d6db4a14256649fd67bee51632d1b5f0b",
+  "source_commit": "57d063980e0be38a55cae0eab1a8e6ce0d9e941f",
+  "notes": "Exercises the repo's %drop_missing macro verbatim (nmiss-based row exclusion across a covariate list) against a small mock 10-row ExpertDAG-shaped dataset (id + 3 baseline covariates) with 3 deliberately missing values, standing in for the restricted-access NIH BioLINCC CDP extract; 7 of 10 rows survive the exclusion."
+}

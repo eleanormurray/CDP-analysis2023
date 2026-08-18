@@ -1,0 +1,283 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.ONESAMPLE  
+Response Variable          adh_measure     
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        11
+Number of Observations Used        11
+
+             Response Profile              
+  Probability modeled is adh_measure='1'   
+
+Ordered Value  adh_measure  Total Frequency
+-------------  -----------  ---------------
+            1  0                          1
+            2  1                         10
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          17.442
+-2 Log L      5.442
+SC           19.830
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1    4.1534          6.2881           0.4363      0.5089
+visit             1   -4.8629         11.1724           0.1894      0.6634
+visit1            1   12.3673         31.7118           0.1521      0.6965
+adhbin0           1    0.8111          1.9238           0.1778      0.6733
+adhr_t1           1    0.5931          1.8601           0.1017      0.7498
+cov0              1   -0.9658          1.6454           0.3445      0.5572
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+visit              0.008        <0.001      >999.999
+visit1          >999.999        <0.001      >999.999
+adhbin0            2.250         0.052        97.677
+adhr_t1            1.810         0.047        69.332
+cov0               0.381         0.015         9.575
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.182
+Pairs                     10  c             1.000
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.ONESAMPLE  
+Response Variable          adh_measure     
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        11
+Number of Observations Used        11
+
+             Response Profile              
+  Probability modeled is adh_measure='1'   
+
+Ordered Value  adh_measure  Total Frequency
+-------------  -----------  ---------------
+            1  0                          1
+            2  1                         10
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          19.065
+-2 Log L      5.065
+SC           21.850
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1    3.5395          6.4306           0.3030      0.5820
+visit             1   -5.8056         12.5985           0.2123      0.6449
+visit1            1   15.7236         36.0038           0.1907      0.6623
+adhbin0           1    1.0770          1.9133           0.3168      0.5735
+adhr_t1           1    0.3036          1.8349           0.0274      0.8686
+cov0              1   -0.6733          1.5951           0.1782      0.6729
+covLag            1    1.0502          1.7422           0.3634      0.5466
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+visit              0.003        <0.001      >999.999
+visit1          >999.999        <0.001      >999.999
+adhbin0            2.936         0.069       124.833
+adhr_t1            1.355         0.037        49.398
+cov0               0.510         0.022        11.623
+covLag             2.858         0.094        86.907
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.182
+Pairs                     10  c             1.000
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.ONESAMPLE  
+Response Variable          adhr_t          
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+            Response Profile            
+   Probability modeled is adhr_t='1'    
+
+Ordered Value  adhr_t    Total Frequency
+-------------  --------  ---------------
+            1  0                       4
+            2  1                       6
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                15.460                    24.311
+SC                 15.763                    26.127
+-2 Log L           13.460                    12.311
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      1.1488         5      0.9497
+Score                 1.0436         5      0.9590
+Wald                  0.9105         5      0.9695
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1    0.2854          5.6972           0.0025      0.9601
+visit             1    0.4279         11.0593           0.0015      0.9691
+visit1            1   -0.6370         31.7879           0.0004      0.9840
+adhbin0           1    1.3266          1.7869           0.5512      0.4578
+adhr_t1           1   -0.9718          1.8972           0.2624      0.6085
+cov0              1   -1.0145          1.5383           0.4349      0.5096
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+visit              1.534        <0.001      >999.999
+visit1             0.529        <0.001      >999.999
+adhbin0            3.768         0.114       125.075
+adhr_t1            0.378         0.009        15.592
+cov0               0.363         0.018         7.394
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      66.7  Somers' D     0.333
+Percent Discordant      33.3  Gamma         0.333
+Percent Tied             0.0  Tau-a         0.178
+Pairs                     24  c             0.667
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.ONESAMPLE  
+Response Variable          adhr_t          
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+            Response Profile            
+   Probability modeled is adhr_t='1'    
+
+Ordered Value  adhr_t    Total Frequency
+-------------  --------  ---------------
+            1  0                       4
+            2  1                       6
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          25.079
+-2 Log L     11.079
+SC           27.197
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -1.3909          6.0222           0.0533      0.8173
+visit             1    2.4970         11.2601           0.0492      0.8245
+visit1            1   -7.0517         32.2720           0.0477      0.8270
+adhbin0           1    0.6435          1.6190           0.1580      0.6910
+adhr_t1           1   -0.7980          1.7768           0.2017      0.6534
+cov0              1   -0.0293          1.6685           0.0003      0.9860
+covFV             1    1.2050          1.6655           0.5235      0.4693
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+visit             12.146        <0.001      >999.999
+visit1            <0.001        <0.001      >999.999
+adhbin0            1.903         0.080        45.452
+adhr_t1            0.450         0.014        14.652
+cov0               0.971         0.037        25.555
+covFV              3.337         0.128        87.296
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      79.2  Somers' D     0.583
+Percent Discordant      20.8  Gamma         0.583
+Percent Tied             0.0  Tau-a         0.311
+Pairs                     24  c             0.792
+
+                                     IPW stabilized weights for adherence at time t
+
+id  visit  adhr_t       stabw_a       stabw_m         stabw         nstabw
+ 1      1       1  1.0602608912  1.0598371401  1.1237038708   1.6280777114
+ 1      2       0   0.480807154  1.0366998951  0.4984527262   3.4752979185
+ 1      3       1  0.5261016742  1.0683493441  0.5620603785   5.2568510374
+ 2      1       0  1.0392938301  0.8860770391  0.9208943998   2.2053692922
+ 2      2       .  1.0392938301  0.7360500471  0.7649722726   3.1172090487
+ 2      3       .  1.0392938301  0.7360500471  0.7649722726   3.1172090487
+ 3      1       1  1.2661783304  1.0848618907  1.3736286175   3.1676327684
+ 3      2       1  0.9128416293  0.9745673025  0.8896256042   5.1223326245
+ 3      3       0  0.6278010162  1.0136863942  0.6363933484  11.6223288291
+ 4      1       0  1.2550398253  1.1935692083  1.4979768906   2.7546549867
+ 4      2       1  1.6792003837  1.1076173806  1.8599115304     7.59364927
+ 4      3       1  1.5732917549  1.0387387188  1.6342390617  16.8211283208

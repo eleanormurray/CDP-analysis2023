@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_partB_unadjusted",
+  "source_file": "SAS/Program3.sas",
+  "source_blob_sha": "afce4037cddfcbca5ba57f5a94a83e3d80f29d20",
+  "source_commit": "57d063980e0be38a55cae0eab1a8e6ce0d9e941f",
+  "notes": "Exercises the repo's %partB_unadjusted macro verbatim (crude PROC FREQ risk-difference tabulation of adherence vs 5-year mortality) against a small mock 20-row ExpertDAG_wide2-shaped dataset (adhx15bin, dth5), standing in for the restricted-access NIH BioLINCC CDP placebo arm; proc printto redirect dropped since Jenner returns the listing directly."
+}

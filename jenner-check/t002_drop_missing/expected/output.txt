@@ -1,0 +1,40 @@
+                                       Before exclusion of missing baseline vars
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+ID                           10
+
+                                        After exclusion of missing baseline vars
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+ID                            7
+
+                                                  Deleted observations
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+ID                            3
+
+                                   Rows remaining after drop_missing (expect 7 of 10)
+
+ ID  age_bin  mi_bin  nonwhite
+101        1       0         0
+102        0       1         1
+104        0       0         1
+106        1       1         1
+107        0       0         0
+109        0       1         0
+110        1       0         1
