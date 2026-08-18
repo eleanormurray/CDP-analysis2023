@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA mock_raw
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote mock_raw (6 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA expertdag_demo
+
+
+NOTE: Read 6 rows from mock_raw.
+NOTE: Wrote expertdag_demo (6 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=expertdag_demo
+
+NOTE: PROC PRINT completed: 6 observations printed, 14 variables

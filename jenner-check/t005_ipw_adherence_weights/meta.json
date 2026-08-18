@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_ipw_adherence_weights",
+  "source_file": "SAS/Program4.sas",
+  "source_blob_sha": "1f779a7eb910209ea55b32745597ee069415af6c",
+  "source_commit": "57d063980e0be38a55cae0eab1a8e6ce0d9e941f",
+  "notes": "Exercises the point-estimate branch of the repo's %partC macro (4 PROC LOGISTIC models for adherence-measured/adherence-level numerator+denominator, merged by id/visit, combined into running per-subject IPW products via RETAIN+FIRST.ID) against a small 12-row mock longitudinal dataset. visit1 (normally the first %RCSPLINE spline component of visit) is supplied directly as a mock covariate rather than macro-derived, since Jenner does not yet handle %RCSPLINE's %GOTO-terminated %DO loop correctly (a known, already-fixed-upstream-but-not-yet-deployed issue; see run log) -- the IPW logistic/weight-construction logic itself is untouched and copied verbatim."
+}

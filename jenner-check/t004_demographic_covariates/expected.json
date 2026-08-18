@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T10:55:00Z",
+  "_captured_run_id": "r_7b8930416923422e9661d1cec8ee02d4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mock_raw (6 rows, 11 columns).",
+    "NOTE: Wrote expertdag_demo (6 rows, 14 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 14 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

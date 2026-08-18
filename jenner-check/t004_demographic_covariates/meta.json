@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_demographic_covariates",
+  "source_file": "SAS/Program_1a_Data_Cleaning_wide.sas",
+  "source_blob_sha": "447dbee3453e505176dc758a8e30d07ef0106b37",
+  "source_commit": "57d063980e0be38a55cae0eab1a8e6ce0d9e941f",
+  "notes": "Exercises the repo's demographic-derivation block (age_bin/age_cat/nonwhite/mi_bin/rbw_bin from raw iage/irc/nmi/rbw) plus the NIHA1-6 -> NIHA_bin -> NIHA_FV array carry-forward block, both copied verbatim, against a small 6-row mock dataset with the same raw column names the original single giant DATA step reads, standing in for the restricted-access NIH BioLINCC CDP extract."
+}
